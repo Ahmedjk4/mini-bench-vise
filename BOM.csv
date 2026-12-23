@@ -1,0 +1,7 @@
+﻿Part Name,STEP File,Quantity,Key Dimensions (mm),Unit,Recommended Material,Solid CAD Mass per Part (g),Benchmark Rate (USD/g),Est. Unit Price (USD),Est. Line Total (USD),Price Source
+Base and fixed jaw,Part1.STEP,1,131.00 x 65.00 x 120.00,pcs,PLA,467.03,0.05,23.35,23.35,https://printlegion.hackclub.com/docs/printers
+Main Screw,Part2.STEP,1,12.00 x 12.00 x 120.00,pcs,PLA,14.55,0.05,0.73,0.73,https://printlegion.hackclub.com/docs/printers
+Handle,Part3.STEP,1,6.50 x 60.00 x 6.50,pcs,PLA,2.39,0.05,0.12,0.12,https://printlegion.hackclub.com/docs/printers
+End Knobs,Part4.STEP,2,20.08 x 12.86 x 20.07,pcs,PLA,3.92,0.05,0.2,0.4,https://printlegion.hackclub.com/docs/printers
+Sliding Jaw,Part5.STEP,1,50.00 x 69.01 x 30.00,pcs,PLA,75.56,0.05,3.78,3.78,https://printlegion.hackclub.com/docs/printers
+TOTAL,,,,,,,,,28.38,
